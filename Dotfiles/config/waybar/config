@@ -1,0 +1,56 @@
+{
+	"layer": "bottom",
+	"position": "top",
+	"height": 40,
+	"margin": 4,
+	
+	"modules-left": ["hyprland/workspaces"],
+	"modules-center": ["clock#time", "clock#date"],
+	"modules-right": ["hyprland/language", "wireplumber", "battery"],
+
+	"hyprland/workspaces":
+	{
+		"format": "{name}",
+		"on-click": "activate"
+	},
+	"clock#time":
+	{
+		"format": "{:%H:%M}",
+		"tooltip": false
+	},
+	"clock#date":
+	{
+		"format": "{:%d.%m %Y}",
+		"tooltip": false
+	},
+	"hyprland/language":
+	{
+		"format": "󰌌  {}",
+		"format-en": "EN",
+		"format-ru": "RU",
+		"keyboard-name": "at-translated-set-2-keyboard",
+		"tooltip": false
+	},
+	"wireplumber":
+	{
+		"format": "{icon} {volume}%",
+		"format-muted": "󰖁",
+		"format-icons": ["󰕿", "󰖀", "󰕾"],
+		"tooltip": false
+	},
+	"battery":
+	{
+		"bat": "BAT1",
+		"interval": 60,
+		"states":
+		{
+			"warning": 20,
+			"critical": 10
+		},
+		"format": "{icon} {capacity}%",
+		"format-charging": "󰂄 {capacity}%",
+		"format-icons": ["󰁺", "󰁻", "󰁼", "󰁽", "󰁾", "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"],
+		"max-length": 25,
+		"tooltip": false
+	}
+}

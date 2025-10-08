@@ -1,0 +1,31 @@
+# starship.toml файл для Starship
+# от Begushchiy
+# 
+# Посмотреть другие Dotfiles Бегущего можно на:
+# https://github.com/rustambegushchiy/BegushchiyOS.git
+
+#=================#
+#===== ПРОМТ =====#
+#=================#
+
+add_newline = false
+format = """
+[](fg:#b8e3e9)$username[ ](bg:#b8e3e9)[](fg:#b8e3e9 bg:#93b1b5)$directory[](fg:#93b1b5) """
+
+#============================#
+#===== ИМЯ ПОЛЬЗОВАТЕЛЯ =====#
+#============================#
+
+[username]
+format = '[$user]($style)'
+style_user = "bg:#b8e3e9 fg:black"
+style_root = "bg:#b8e3e9 fg:black"
+show_always = true
+
+#======================#
+#===== ДИРЕКТОРИИ =====#
+#======================#
+
+[directory]
+format = '[$path]($style)'
+style = "bg:#93b1b5 fg:black"

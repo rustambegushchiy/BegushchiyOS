@@ -1,0 +1,12 @@
+# config файл для Cava
+# от Begushchiy 
+#
+# Посмотреть другие Dotfiles Бегущего можно на:
+# https://github.com/rustambegushchiy/BegushchiyOS.git
+
+#===========================#
+#===== НАСТРОЙКА ЦВЕТА =====#
+#===========================#
+
+[color]
+foreground = '#b8e3e9'

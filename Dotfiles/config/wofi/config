@@ -1,0 +1,30 @@
+# config файл для Wofi
+# от Begushchiy
+# 
+# Посмотреть другие Dotfiles Бегущего можно на:
+# https://github.com/rustambegushchiy/BegushchiyOS.git
+
+#==================#
+#===== КОНФИГ =====#
+#==================#
+
+# Стиль
+style=/home/rustam/.config/wofi/style.css
+
+# Скрытие ползунка скрола
+hide_scroll=true
+
+# Отключение лишних опций
+no_actions=true
+
+# Режим
+show=drun
+
+# Надпись в строке поиска
+prompt=Search:
+
+# Терминал
+term=kitty
+
+# Отключение иконок
+allow_images = false
